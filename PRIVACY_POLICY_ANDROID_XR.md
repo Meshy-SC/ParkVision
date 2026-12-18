@@ -2,15 +2,17 @@
 
 - **App:** ParkVision (ParkVision: Sliding Car Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 15, 2026
+- **Last updated:** December 18, 2026
 
 ---
 
 ## Summary
 
-ParkVision has no accounts, no servers, no advertising and no analytics. Your progress and settings stay on your device. We cannot see them.
+ParkVision has no accounts of its own, no servers, no advertising and no analytics. Your progress and settings stay on your device. We cannot see them.
 
 ParkVision is free to download and sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
+
+ParkVision has leaderboards through **Google Play Games**. If you are signed in to Play Games, the app sends your scores to Google, and other players see them with your Play Games profile name and picture (section 2.4).
 
 On phones and tablets the puzzle is drawn on the screen and the app asks for no permission. On an Android XR headset, to put the puzzle on your floor, the app can use your headset's scan of the room and the position of your head. Both are optional, both are used on your device only, and the game plays without them.
 
@@ -59,7 +61,18 @@ On a phone or tablet, Android tells the app where you touch the screen: to slide
 
 Before your headset asks for the room scan and the head position, the app explains what they are for. You can change your answer at any time in the headset's settings.
 
-### 2.4 Emails you send us
+### 2.4 Leaderboards (Google Play Games)
+
+ParkVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Iron World** to **Legend World** (your score in that world). Your score is the one the game shows: 10 points for a level completed with three stars, 7 with two and 5 with one.
+
+- **Signing in:** the leaderboards use your **Google Play Games profile**. Android signs you in automatically if you already use Play Games; otherwise Google offers to create a profile when you open the leaderboards (**Leaderboards** in the level browser, or the trophy button on a phone). You can play without signing in: your scores then stay on your device.
+- **What is sent:** while you are signed in, when you complete a level and when the app starts, the app sends your total score and your world scores to Google through the Google Play Games Services library, which is Google's code inside the app. Google keeps your best score on each board under your Play Games player ID.
+- **What other players see:** your scores with your Play Games profile name and picture, on ParkVision's leaderboards in Google's Play Games screens, according to your Play Games profile's visibility settings.
+- **On your device:** the app does not save the leaderboards or other players' names.
+
+Google processes your Play Games profile, player ID and scores under [Google's Privacy Policy](https://policies.google.com/privacy) and the Play Games settings of your Google account.
+
+### 2.5 Emails you send us
 
 If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.
 
@@ -67,7 +80,7 @@ If you email us for support or to request deletion, we receive your email addres
 
 ## 3. Data That Stays on Your Device
 
-To keep your game going, the app saves the following in its private storage on your device. **It is not sent to us, and we cannot see it.**
+To keep your game going, the app saves the following in its private storage on your device. **It is not sent to us, and we cannot see it.** Only your scores also go to Google Play Games, if you are signed in (section 2.4).
 
 - Level completions, best move counts, star ratings and scores
 - Your sound settings
@@ -79,11 +92,11 @@ To keep your game going, the app saves the following in its private storage on y
 
 ---
 
-## 4. Data We Do Not Collect
+## 4. Crash Reports and What the App Does Not Use
 
-We collect nothing. In particular, ParkVision does **not** collect:
+Apart from what section 2 describes, ParkVision does not use:
 
-- Your name, email address or phone number (unless you email us, as in section 2.4)
+- Your name, email address or phone number (unless you email us, as in section 2.5)
 - Your payment details
 - Hardware serial numbers or advertising identifiers
 - Location, whether precise or approximate
@@ -97,6 +110,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your purchases** are stored by **Google**, as part of your Google account, under [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Your leaderboard scores** are stored by **Google** with your Play Games profile, and shown to other players (section 2.4).
 - ParkVision has **no servers, no database and no user accounts** of its own. We (the developer) do not receive your identity or your list of purchases. Google Play Console shows us order records for our add-ons (an order number, the item, the price and the country) and the crash details described in section 4.
 - We do not use any data processors, service providers or partners that can access this data.
 
@@ -109,7 +123,8 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
 | Your touches; room scan, head position and what you pinch on a headset | Not kept: used on the spot while you play. |
 | Data on your device (section 3) | Until you reset your progress (progress only), clear the app's storage or uninstall the app. |
-| Emails you send us | While we handle your request (section 2.4). |
+| Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
+| Emails you send us | While we handle your request (section 2.5). |
 
 ---
 
@@ -124,13 +139,17 @@ You can delete it yourself, immediately:
 - In ParkVision, **Settings → Reset All Progress** deletes your level completions, move counts, star ratings and scores. Your purchases and solution credits are kept.
 - **Uninstalling ParkVision**, or clearing its storage in the device's settings, permanently deletes all of the app's data from your device. World purchases stay on your Google account: if you install the app again, **Settings → Restore Purchases** brings them back.
 
+### Your leaderboard scores
+
+Your scores belong to your Play Games profile. You can delete your Play Games data for ParkVision, or your whole Play Games profile, in your Google account's Play Games settings.
+
 ### Data held by Google
 
 Your purchases are part of your Google account, and Google keeps them so that you can restore them. You can manage or delete the data Google holds about your account with Google's own tools, described in [Google's Privacy Policy](https://policies.google.com/privacy). We hold no copy of this data.
 
 ### Ask us
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we hide your entries from ParkVision's leaderboards (give us your Play Games profile name so we can find them; Google lets developers hide a player's scores, and only you can delete them, as described above), delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
 
 We will not refuse a deletion request. No law requires us to keep any of this data.
 
@@ -152,6 +171,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your purchases to deliver and restore what you bought. This is necessary to perform our contract with you.
+- Your scores go to Google Play Games only if you are signed in to Play Games, to run the leaderboards you see. This is our legitimate interest in providing the game you use.
 - The room scan and the head position are used only if you allow them in your headset. This is your consent, and you can withdraw it in the headset's settings.
 - We use your emails because you asked us something. This is our legitimate interest.
 
@@ -159,7 +179,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 ## 9. Network Activity
 
-The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play and the Google Play Billing library, for purchases: prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered (section 2.1).
+The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of your purchases, and marking credit packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.4).
 
 ---
 
@@ -167,7 +187,7 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 - **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional, Android XR headsets only:** the height of your floor (section 2.3).
 - **Head position (`HEAD_TRACKING`), optional, Android XR headsets only:** where your head is, to put the parking lot in front of you and turn its cards to face you (section 2.3).
-- **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing library, to reach Google Play for purchases.
+- **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing and Google Play Games Services libraries, to reach Google Play for purchases and the leaderboards.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
 ParkVision does not request access to the camera, microphone, location, contacts, eye tracking, hand tracking, files outside its own storage, or any advertising identifier.
@@ -176,19 +196,19 @@ ParkVision does not request access to the camera, microphone, location, contacts
 
 ## 11. Third Parties, Advertising and Sharing
 
-ParkVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Google, which runs Android, Android XR, Google Play and Google Play's purchases as described in section 2.
+ParkVision contains **no advertising, no analytics and no tracking code**. We do not sell or rent your data. The only other party involved is Google, which runs Android, Android XR, Google Play, Google Play's purchases and Google Play Games as described in section 2; your scores are shown to other players on Play Games (section 2.4).
 
 ---
 
 ## 12. Children
 
-ParkVision never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. Purchases follow the rules of the Google account in use, including Google's parental controls. A parent or guardian can request deletion of a child's data as described in section 7.
+ParkVision never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. It has no chat and no user-generated content; its only online feature apart from purchases is the Play Games leaderboards. Purchases follow the rules of the Google account in use, including Google's parental controls. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 
 ## 13. Security
 
-We keep no copy of your data on any server. The data on your device is kept in the app's private storage, which other apps cannot read.
+We keep no copy of your data on any server of ours. The data on your device is kept in the app's private storage, which other apps cannot read.
 
 ---
 
@@ -206,4 +226,4 @@ If we change this policy, we will publish the new version here and update the "L
 
 ---
 
-*ParkVision is not affiliated with Google LLC. Android, Android XR and Google Play are trademarks of Google LLC.*
+*ParkVision is not affiliated with Google LLC. Android, Android XR, Google Play and Google Play Games are trademarks of Google LLC.*
