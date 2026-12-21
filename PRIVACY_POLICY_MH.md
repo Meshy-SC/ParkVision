@@ -1,8 +1,10 @@
 # ParkVision Privacy Policy — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/ParkVision/meta-quest/privacy/
+
 - **App:** ParkVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -12,11 +14,11 @@ ParkVision is free to download, sells add-ons through the Meta Horizon Store and
 
 - your **Meta user ID** for this app (Meta's "User ID" feature)
 - your **ParkVision in-app purchase data**: which worlds and solution-credit packs your Meta account owns, and whether each credit pack has been delivered (Meta's "In-app purchases and/or downloadable content" feature)
-- your **Meta username** (Meta's "User profile" feature), shown next to your score on the leaderboards
+- your **Meta display name** (or your Meta username if you have no display name) (Meta's "User profile" feature), shown next to your score on the leaderboards
 - your **Meta friends who also play ParkVision** (Meta's "Friends" feature), to show the leaderboards among your friends
-- your **scores** (the points the game shows for your completed levels), sent to Meta's leaderboards, where other ParkVision players see them with your Meta username
+- your **scores** (the points the game shows for your completed levels), sent to Meta's leaderboards, where other ParkVision players see them with your Meta display name
 
-ParkVision uses this data only to show you the add-on prices, let you buy add-ons, unlock what you bought and restore it, and to run the leaderboards. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your game progress and settings are stored on your headset.
+ParkVision uses this data only to show you the add-on prices, let you buy add-ons, unlock what you bought and restore the worlds you bought, and to run the leaderboards. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your game progress and settings are stored on your headset.
 
 Any user can ask us to delete their data at any time, free of charge. Section 7 explains how.
 
@@ -52,7 +54,7 @@ The first ten levels of the Iron world and the first level of every other world 
 What happens:
 
 - **What is collected:** the prices of these add-ons in your currency, the list of add-ons your Meta account owns, and the identifier (SKU) of each solution-credit pack you buy and whether it has been delivered.
-- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once and then tell Meta that the pack was delivered, and to restore your purchases after a reinstall or on another headset (**Settings → Restore Purchases**).
+- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once and then tell Meta that the pack was delivered, and to restore your world purchases after a reinstall or on another headset (**Settings → Restore Purchases**); solution credits are consumable and are not restored.
 - **Payment** happens entirely in Meta's own checkout, run by Meta. Your payment details, name, email address and billing address stay with Meta.
 
 ### 2.3 Ownership check (entitlement)
@@ -64,10 +66,10 @@ When the app starts, it asks Meta Horizon OS whether your Meta account is entitl
 ParkVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Iron World** to **Legend World** (your score in that world). Your score is the one the game shows: 10 points for a level completed with three stars, 7 with two and 5 with one.
 
 - **What is sent:** when you complete a level, and when the app starts, ParkVision sends your total score and your world scores to Meta's leaderboards through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best score on each board.
-- **What other players see:** your **Meta username** and your scores, on ParkVision's leaderboards: in the app (**Leaderboards** in the level browser), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play ParkVision when you pass their score, and notify you when they pass yours.
-- **Your Meta username (User profile):** when you open the leaderboards, the app receives from Meta the usernames of the players on them, yours included, to show them next to the scores. It does not use your profile photo.
-- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play ParkVision. The app receives only those friends' usernames and scores, never your full friends list.
-- **What it is used for:** only to show the leaderboards. The usernames, scores and friends that the app receives are shown on the screen and are not saved by the app.
+- **What other players see:** your **Meta display name** and your scores, on ParkVision's leaderboards: in the app (**Leaderboards** in the level browser), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play ParkVision when you pass their score, and notify you when they pass yours.
+- **Your Meta display name (User profile):** when you open the leaderboards, the app receives from Meta the display names (or, for players without one, the usernames) of the players on them, yours included, to show them next to the scores. It does not use your profile photo.
+- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play ParkVision. The app receives only those friends' display names and scores, never your full friends list.
+- **What it is used for:** only to show the leaderboards. The display names, scores and friends that the app receives are shown on the screen and are not saved by the app.
 
 ### 2.5 Mixed reality, controllers and hands
 
@@ -105,7 +107,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your Meta user ID and your purchases** are stored by **Meta** on Meta's servers, as part of your Meta account, under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
-- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and shown with your Meta username to other ParkVision players (section 2.4).
+- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and shown with your Meta display name to other ParkVision players (section 2.4).
 - **Your game progress** (section 3) is stored on your headset, and in Meta's cloud backup if you have it turned on.
 - ParkVision has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our add-ons and the crash details described in section 4.
 - No data processors, service providers or partners other than Meta have access to this data.
@@ -118,7 +120,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 |---|---|
 | Meta user ID | Processed for each purchase request and each time scores are sent or a leaderboard is opened; kept by Meta as part of your Meta account. |
 | Your leaderboard scores | Kept by Meta on ParkVision's leaderboards until we delete them at your request (section 7) or remove the leaderboards. |
-| Usernames and friends received for the leaderboards | Only while a leaderboard is on screen; not saved. |
+| Display names and friends received for the leaderboards | Only while a leaderboard is on screen; not saved. |
 | Your purchases | On your Meta account, kept by Meta under Meta's Privacy Policy. |
 | Data on your headset (section 3) | Until you reset your progress (progress only) or uninstall the app. |
 | Emails you send us | While we handle your request (section 2.6). |
@@ -138,7 +140,7 @@ You can delete it yourself, immediately:
 
 ### Your user ID, purchase data and leaderboard scores
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on ParkVision's leaderboards (give us your Meta username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on ParkVision's leaderboards (give us your Meta display name or username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
 
 Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
@@ -162,7 +164,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your Meta user ID and your purchases to deliver and restore what you bought. This is necessary to perform our contract with you.
-- We use your Meta user ID, username, friends who play ParkVision and scores to run the leaderboards you see in the app. This is necessary to provide the game you use, and it is our legitimate interest.
+- We use your Meta user ID, display name, friends who play ParkVision and scores to run the leaderboards you see in the app. This is necessary to provide the game you use, and it is our legitimate interest.
 - The ownership check protects the app from unlicensed copies. This is our legitimate interest.
 - We use your emails because you asked us something. This is also our legitimate interest.
 
@@ -191,7 +193,7 @@ ParkVision contains **no advertising, analytics or tracking code**. Your data is
 
 ## 12. Children
 
-ParkVision is rated for everyone (ESRB Everyone, PEGI 3). It processes the same limited data (section 2) for every user, whatever their age, and asks no one for personal details. It has no chat and no user-generated content; its only online feature apart from purchases is the leaderboards, which show Meta usernames and scores. A parent or guardian can request deletion of a child's data as described in section 7.
+ParkVision is rated for everyone (ESRB Everyone, PEGI 3). It processes the same limited data (section 2) for every user, whatever their age, and asks no one for personal details. It has no chat and no user-generated content; its only online feature apart from purchases is the leaderboards, which show Meta display names and scores. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 

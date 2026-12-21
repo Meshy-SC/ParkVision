@@ -1,62 +1,82 @@
-# Privacy Policy for ParkVision — Apple TV
+# Privacy Policy for ParkVision
 
-**Last Updated:** March 16, 2026
+> This page has moved: https://meshy-sc.github.io/ParkVision/privacy/  
+> The Apple TV version of ParkVision is no longer offered. The text below covers ParkVision on iPhone, iPad, Mac and Apple Vision Pro.
+
+**Last Updated:** December 21, 2026
 
 ## Overview
 
-ParkVision ("the App") is a 3D sliding-block puzzle game available on Apple TV (tvOS). We are committed to protecting your privacy and being transparent about how we handle your data.
+ParkVision ("the App") is a sliding-vehicle puzzle game for iPhone, iPad, Mac and Apple Vision Pro, developed by Meshy. This policy explains what the App stores, what goes to Apple's services, and what reaches us (nothing, unless you email us).
 
 ## Data Collection
 
-ParkVision does **not** collect, store, or transmit any user data to our servers. We have no servers, no databases, and no access to your information.
+We have no servers, no databases, no analytics and no advertising. We do not receive your progress, your scores or your purchases. The levels play offline; the App goes online only through Apple's own services: iCloud sync, Game Center and in-app purchases.
 
 ### We Do NOT Collect
 - Personal identification information
 - Location data
 - Usage analytics or tracking
 - Advertising identifiers
-- Any data whatsoever
+- Any data beyond the scores you send to Game Center (see below)
 
 ## Data Storage
 
-All your data remains under your control:
-1. **Locally** on your Apple TV
-2. **In your private iCloud account** (if iCloud is enabled)
+Your game data is kept in two places, both under your control:
+1. **On your device**
+2. **In your private iCloud account** (if iCloud is enabled), so it syncs across your devices
 
-We have **zero access** to your data. Apple's iCloud infrastructure ensures your data remains private and encrypted.
+This data is your level completions, star ratings and move counts, your settings, your solution credits, the solutions you unlocked, and the worlds you own. It is stored with Apple's SwiftData and synced through Apple's CloudKit in your own private iCloud database. Deleting the App does not delete the iCloud copy.
+
+We have **no access** to your data.
+
+## Game Center Leaderboards
+
+If you are signed in to Game Center, the App sends your scores (10, 7 or 5 points for each solved level, by stars; your total and each world's total) to ParkVision's Game Center leaderboards: "All Worlds" and one for each world. Other players see them with your Game Center name. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center in your device's Settings.
+
+## Apple Vision Pro
+
+On Apple Vision Pro, the App uses the floor planes around you and your head position, on the device only, to place the board. visionOS asks for your permission first. This information is never saved or sent. The App never receives camera images.
 
 ## In-App Purchases
 
-ParkVision offers optional in-app purchases (Solution Credits) through Apple's StoreKit. All payment processing is handled entirely by Apple. We do not receive, store, or have access to any payment information. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
+ParkVision sells world unlocks, the All Worlds bundle and solution-credit packs through Apple's StoreKit. All payment processing is handled by Apple. We do not receive, store, or have access to your payment information. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
 
 ## Third-Party Services
 
-ParkVision does **not** integrate any third-party SDKs, analytics, advertising frameworks, or tracking services. The App uses only Apple first-party frameworks.
-
-### iCloud
-If enabled, your data syncs via Apple's iCloud across all your Apple devices, including Apple TV. Apple's privacy policy applies: [apple.com/privacy](https://www.apple.com/privacy/)
+ParkVision does **not** integrate any third-party SDKs, analytics, advertising frameworks, or tracking services. It uses only Apple frameworks (SwiftUI, RealityKit, ARKit, AVFoundation, SwiftData with CloudKit, GameKit and StoreKit).
 
 ## Data Sharing
 
 We do **not**:
 - Sell your data
-- Share your data with third parties
+- Share your data with third parties (your leaderboard scores go to Apple's Game Center only while you are signed in to it)
 - Use your data for advertising
 - Track your behavior
 
+## Required Reason APIs
+
+In accordance with Apple's privacy requirements, the App declares usage of the following APIs in its privacy manifest:
+
+| API Category | Reason | Purpose |
+|---|---|---|
+| UserDefaults | CA92.1 | Storing app-only bookkeeping (review prompt, purchase checks) and migrating legacy progress |
+| System Boot Time | 35F9.1 | Timing head-position queries on Apple Vision Pro |
+
 ## Children's Privacy
 
-ParkVision does not knowingly collect data from children under 13.
+ParkVision does not ask anyone, including children under 13, for personal information.
 
 ## Your Rights
 
-You can:
-- **Delete your data** by removing the app from your Apple TV (local data) and disabling iCloud sync
-- **Disable sync** by turning off iCloud for the app in your Apple TV Settings
+- **Reset your progress:** Settings → Reset All Progress deletes your progress on all your devices.
+- **Delete your data:** deleting the App removes its data from this device; you can delete its iCloud data in your device's iCloud storage settings.
+- **Stop sending scores:** sign out of Game Center in your device's Settings.
+- **Emails:** if you emailed us, you can ask us to delete your emails.
 
 ## Changes to This Policy
 
-We may update this policy. Continued use of the app after changes constitutes acceptance.
+We may update this policy. Any changes will be reflected by the "Last Updated" date above.
 
 ## Contact
 

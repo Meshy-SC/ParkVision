@@ -1,5 +1,7 @@
 # ParkVision Support (Meta Quest)
 
+> This page has moved: https://meshy-sc.github.io/ParkVision/meta-quest/support/
+
 **Welcome to ParkVision Support.** We are here to help you get the most out of your puzzle experience on Meta Quest.
 
 ## Supported Devices
@@ -44,10 +46,10 @@ Finish a level in par, the fewest moves possible. Within 20% above par earns two
 ParkVision is free to download. The first ten levels of the Iron world, and the first level of each of the other nine worlds, are free to play.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels, and one purchase unlocks all ten worlds at once. Buy them from the banner above a world's levels, when the game offers the next world after a free level, or in **Settings → Purchases**. Purchases go through the Meta Horizon Store's own checkout.
+Each world is a one-time purchase that unlocks all 100 of its levels, and one purchase unlocks all ten worlds at once. Buy a world from the banner above its levels or when the game offers it after the last level you can play without it; the All Worlds purchase is also in **Settings → Purchases**. Purchases go through the Meta Horizon Store's own checkout.
 
 **What are solution credits?**
-The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. Levels you have already completed show their solution for free. You get one credit free; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
+The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. Completing a level does not unlock its solution; that takes a credit too. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
 
 **My purchase is missing.**
 Make sure the headset is online and signed in to the account that made the purchase, then open **Settings → Restore Purchases**. If it is still missing, contact us (see below).
@@ -60,7 +62,7 @@ In the level browser, open **Settings**. You can turn the background music and e
 ### Data and Privacy
 
 **What data does ParkVision collect?**
-Very little, and we never see it. Your progress, settings and solution credits are stored on the headset only. Purchases go through the Meta Horizon Store: Meta uses your Meta account's user ID to know which add-ons you own, and the App receives only that list. ParkVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_MH.md).
+Very little. Your progress, settings and solution credits are stored on the headset, and in Meta's cloud backup if you turned it on. Purchases go through the Meta Horizon Store, which uses your Meta user ID to know which add-ons you own. Your scores go to Meta's leaderboards, where other players see them with your Meta display name. ParkVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/ParkVision/meta-quest/privacy/).
 
 **How do I start over?**
 Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept.

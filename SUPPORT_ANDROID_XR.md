@@ -1,5 +1,7 @@
 # ParkVision Support (Android phones, tablets and Android XR)
 
+> This page has moved: https://meshy-sc.github.io/ParkVision/android-xr/support/
+
 **Welcome to ParkVision Support.** We are here to help you get the most out of your puzzle experience on Android phones, tablets and Android XR headsets.
 
 ## Supported Devices
@@ -54,13 +56,13 @@ Finish a level in par, the fewest moves possible. Within 20% above par earns two
 ParkVision is free to download. The first ten levels of the Iron world, and the first level of each of the other nine worlds, are free to play.
 
 **How do I unlock a whole world?**
-Each world is a one-time purchase that unlocks all 100 of its levels, and one purchase unlocks all ten worlds at once. Buy them from the banner above a world's levels, when the game offers the next world after a free level, or in **Settings → Purchases**. Purchases go through Google Play.
+Each world is a one-time purchase that unlocks all 100 of its levels, and one purchase unlocks all ten worlds at once. Buy a world from the banner above its levels or when the game offers it after the last level you can play without it; the All Worlds purchase is also in **Settings → Purchases**. Purchases go through Google Play.
 
 **I bought single worlds and then All Worlds.**
 The All Worlds purchase opens every world, including the ones you already own; earlier purchases of single worlds are not refunded automatically. If you bought it by mistake, ask Google Play for a refund or contact us.
 
 **What are solution credits?**
-The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. Completing a level does not unlock its solution; that takes a credit too. You get one credit free; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
+The solution button plays a level's solution. One credit unlocks a level's solution for good: replay it as often as you like. Completing a level does not unlock its solution; that takes a credit too. You start with one credit; packs of 1, 5, 10 and 25 credits are in **Settings → Purchases**, or offered when you press the solution button with no credit left.
 
 **Do my purchases survive a reinstall?**
 Worlds do: they belong to your Google account, and the game finds them again when it opens (or with **Settings → Restore Purchases**). Solution credits you have not used, and the solutions you unlocked, are stored on the device only: uninstalling the app or clearing its storage loses them, unless Android's backup restores the app's data.
@@ -76,7 +78,7 @@ In the level browser, open **Settings**. You can turn the background music and e
 ### Data and Privacy
 
 **What data does ParkVision collect?**
-None. Your progress, settings and solution credits are stored on the device only. Purchases go through Google Play, which tells the app, on your device, which add-ons your Google account owns. ParkVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](PRIVACY_POLICY_ANDROID_XR.md).
+Very little, and we never see it. Your progress, settings and solution credits are stored on the device, and in your Android backup if it is on. Purchases go through Google Play, which tells the app, on your device, which add-ons your Google account owns. If you are signed in to Google Play Games, your scores go to Google's leaderboards. ParkVision has no servers, ads or analytics. For full details, including how to delete your data, see our [Privacy Policy](https://meshy-sc.github.io/ParkVision/android-xr/privacy/).
 
 **How do I start over?**
 Open **Settings → Reset All Progress**. This permanently deletes all level completions, star ratings and scores. Your purchases and solution credits are kept.

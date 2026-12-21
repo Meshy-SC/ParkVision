@@ -1,14 +1,16 @@
 # ParkVision Privacy Policy — Android phones, tablets and Android XR
 
+> This page has moved: https://meshy-sc.github.io/ParkVision/android-xr/privacy/
+
 - **App:** ParkVision (ParkVision: Sliding Car Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
 ## Summary
 
-ParkVision has no accounts of its own, no servers, no advertising and no analytics. Your progress and settings stay on your device. We cannot see them.
+ParkVision has no accounts of its own, no servers, no advertising and no analytics. Your progress and settings stay on your device (and in your Android backup, if it is on). We cannot see them.
 
 ParkVision is free to download and sells add-ons through Google Play. Google Play handles the payment; the app only learns which add-ons you own, on your device, so that it can unlock them.
 
@@ -44,7 +46,7 @@ What happens:
 
 - **Payment** happens entirely in Google Play's own purchase screen, with your Google account. We never see or receive your payment details, your name, your email address or your billing address.
 - **What the app receives from Google Play, on your device:** the prices of these add-ons in your currency, the list of add-ons your Google account bought in ParkVision, and a purchase reference for each one.
-- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once, and to restore your purchases after a reinstall or on another device (**Settings → Restore Purchases**). The app does not send this information anywhere.
+- **How it is used:** to open the worlds you own, to add the credits of each pack exactly once, and to restore your world purchases after a reinstall or on another device (**Settings → Restore Purchases**); solution credits are consumable and are not restored. The app does not send this information anywhere.
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 

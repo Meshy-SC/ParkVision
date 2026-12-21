@@ -1,5 +1,7 @@
 # ParkVision Support
 
+> This page has moved: https://meshy-sc.github.io/ParkVision/support/
+
 **Welcome to ParkVision Support.** We are here to help you get the most out of your puzzle experience.
 
 ## Supported Platforms
@@ -16,10 +18,10 @@ ParkVision is available on the following Apple platforms:
 ### Getting Started
 
 **How do I play?**
-Slide vehicles by dragging them along their movement axis to clear a path for the red vehicle to reach the exit.
+Slide cars and trucks along their lane, forwards or backwards, to clear a path for the glowing car to the exit gap marked with arrows.
 
 **How many levels are there?**
-ParkVision features 1,000 hand-crafted puzzles across 10 difficulty tiers: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster, and Legend.
+1,000 levels, each checked to have a solution, in 10 worlds of 100: Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend.
 
 ### Stars & Scoring
 
@@ -27,36 +29,59 @@ ParkVision features 1,000 hand-crafted puzzles across 10 difficulty tiers: Iron,
 Complete a level in the optimal (fewest) number of moves. Star thresholds are based on the verified optimal solution for each puzzle.
 
 **What are Solution Credits?**
-Solution Credits let you view the optimal solution for any level. You start with a few free credits and can purchase more from the in-game store.
+A solution credit plays a level's optimal solution; one credit unlocks that level's solution for good. Completing a level does not unlock its solution. You start with one credit, and packs of 1, 5, 10 and 25 are in **Settings → Purchases**.
+
+### Worlds & Purchases
+
+**What can I play without buying?**
+Levels 1 to 10 of the Iron world and level 1 of every other world.
+
+**How do I unlock the other levels?**
+Each world is a one-time in-app purchase, or unlock all ten at once with the All Worlds bundle.
+
+**How do I restore my purchases?**
+Open **Settings → Purchases → Restore Purchases**, signed in with the same Apple Account. The worlds you bought come back. Solution credits are consumable: Restore Purchases does not bring them back (with iCloud on, your credit balance syncs between your devices).
+
+**A purchase didn't go through, or I want a refund.**
+Purchases are handled by Apple. For refunds or billing questions, use Apple's [Report a Problem](https://reportaproblem.apple.com) page.
+
+### Leaderboards
+
+**Where are the leaderboards?**
+ParkVision has Game Center leaderboards: "All Worlds" and one for each world. Each solved level scores 10 points with three stars, 7 with two and 5 with one. Your scores are sent while you are signed in to Game Center.
 
 ### iCloud Sync
 
 **Does ParkVision sync across my devices?**
-Yes! If iCloud is enabled, your progress, star ratings, and settings sync automatically across all your Apple devices signed in to the same iCloud account.
-
-**How do I enable or disable iCloud sync?**
-Go to **Settings > [your name] > iCloud** on your device and toggle ParkVision on or off.
+Yes. If iCloud is enabled, your progress, star ratings, settings, solution credits and worlds sync automatically across your Apple devices signed in to the same Apple Account.
 
 **My data is not syncing. What should I do?**
 1. Ensure you are signed in to iCloud on all devices.
-2. Check that iCloud sync is enabled for ParkVision in your device settings.
+2. Check that iCloud is enabled for ParkVision in your device settings.
 3. Make sure you have an active internet connection.
 4. Try restarting the app.
+
+**How do I start over?**
+Open **Settings → Reset All Progress**. This deletes all level completions, star ratings and scores, on all devices that use your iCloud account. It can't be undone.
 
 ### Controls
 
 **iPhone & iPad**
-- Drag a vehicle to slide it along its axis.
-- Flick for quick movement.
+- Drag a vehicle to slide it along its lane.
+- Pinch to zoom; rotate with two fingers to orbit.
+- ⌘Z undoes the last move on iPad with a keyboard.
 
 **Mac**
 - Click and drag vehicles with the mouse or trackpad.
 - ⌘Z to undo the last move.
 
 **Apple Vision Pro**
-- Look at a vehicle to highlight it.
-- Pinch and drag to slide it.
-- Use the toolbar and HUD ornament for controls.
+- Look at a vehicle and pinch and drag to slide it.
+- Use the toolbar floating beside the board to undo, play the solution and change level.
+
+### Accessibility
+
+VoiceOver reads each vehicle's type, row, column and orientation.
 
 ### Troubleshooting
 
@@ -68,10 +93,17 @@ Go to **Settings > [your name] > iCloud** on your device and toggle ParkVision o
 
 **No sound.**
 - Check that your device is not in Silent Mode.
-- Verify that Music and Sound Effects are enabled in the in-game Settings.
+- Verify that Puzzle Audio and All Sound Effects are on in the in-game Settings.
 
 **A level seems unsolvable.**
-Every level has a verified solution. Try using a Solution Credit to see the optimal path, or undo your moves and try a different approach.
+Every level has a verified solution. Try a solution credit to see the optimal path, or undo your moves and try a different approach.
+
+**Does the app work offline?**
+Levels play offline; purchases, Game Center and iCloud sync need a connection.
+
+## Privacy
+
+See the [ParkVision Privacy Policy](https://meshy-sc.github.io/ParkVision/privacy/).
 
 ## Contact Us
 
