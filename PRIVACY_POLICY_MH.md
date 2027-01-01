@@ -4,7 +4,7 @@
 
 - **App:** ParkVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 23, 2026
+- **Last updated:** January 1, 2027
 
 ---
 
@@ -45,9 +45,9 @@ This policy covers ParkVision on Meta Quest headsets running Meta Horizon OS (Me
 
 ### 2.2 Your ParkVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
-The first ten levels of the Iron world and the first level of every other world are free. In the app you can buy:
+The first ten levels of the Meadow world and the first level of every other world are free. In the app you can buy:
 
-- each of the ten worlds (Iron, Bronze, Silver, Gold, Platinum, Emerald, Diamond, Master, Grandmaster and Legend), which unlocks all of its levels for good
+- each of the ten worlds (Meadow, Beach, Lagoon, Jungle, Volcano, Crystal, Glacier, Sunset, Moon and Galaxy), which unlocks all of its levels for good
 - all ten worlds at once, in one purchase
 - packs of solution credits; one credit unlocks one level's solution for good
 
@@ -63,10 +63,10 @@ When the app starts, it asks Meta Horizon OS whether your Meta account is entitl
 
 ### 2.4 Leaderboards (Meta "User profile" and "Friends" features)
 
-ParkVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Iron World** to **Legend World** (your score in that world). Your score is the one the game shows: 10 points for a level completed with three stars, 7 with two and 5 with one.
+ParkVision has eleven leaderboards: **All Worlds** (your total score) and one for each world, from **Meadow** to **Galaxy** (your score in that world). Your score is the one the game shows: 10 points for a level completed with three stars, 7 with two and 5 with one.
 
 - **What is sent:** when you complete a level, and when the app starts, ParkVision sends your total score and your world scores to Meta's leaderboards through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best score on each board.
-- **What other players see:** your **Meta display name** and your scores, on ParkVision's leaderboards: in the app (**Leaderboards** in the level browser), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play ParkVision when you pass their score, and notify you when they pass yours.
+- **What other players see:** your **Meta display name** and your scores, on ParkVision's leaderboards: in the app (**Leaderboards**, the trophy on the menu), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play ParkVision when you pass their score, and notify you when they pass yours.
 - **Your Meta display name (User profile):** when you open the leaderboards, the app receives from Meta the display names (or, for players without one, the usernames) of the players on them, yours included, to show them next to the scores. It does not use your profile photo.
 - **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play ParkVision. The app receives only those friends' display names and scores, never your full friends list.
 - **What it is used for:** only to show the leaderboards. The display names, scores and friends that the app receives are shown on the screen and are not saved by the app.
@@ -74,7 +74,7 @@ ParkVision has eleven leaderboards: **All Worlds** (your total score) and one fo
 ### 2.5 Mixed reality, controllers and hands
 
 - **Passthrough.** The app places the parking lot on the floor of your room using the headset's passthrough view, which Meta Horizon OS draws on the headset.
-- **Head position.** To draw the pointer from your controller or hand, and to open the level-complete and purchase cards where you are looking, the app uses the headset's position from Meta Horizon OS while you play.
+- **Head position.** To draw the pointer from your controller or hand, to turn the bar of controls to the side you stand on, and to open the cards (results, levels, settings, purchases) in front of you, the app uses the headset's position from Meta Horizon OS while you play.
 - **Controllers and hands.** The app uses your Touch controllers' buttons and pointing direction, or, if you play with your hands, the position of your hands and your pinch, so that you can point at the vehicles, drag them and press buttons.
 
 The head position, controller and hand input are used only while you play, on your headset.
@@ -93,6 +93,9 @@ To keep your game going, the app stores the following in its private storage on 
 - Your music and sound-effect settings
 - Your solution credits, the levels whose solution you unlocked, and the identifiers of the credit packs already added, so that a pack is never added twice
 - The add-ons your Meta account owns: a copy of Meta's answer, so the game also works offline
+- For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several levels won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored on another headset. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
