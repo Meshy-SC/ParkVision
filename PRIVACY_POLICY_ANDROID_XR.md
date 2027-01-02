@@ -4,7 +4,7 @@
 
 - **App:** ParkVision (ParkVision: Sliding Car Puzzle on Google Play)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** January 1, 2027
+- **Last updated:** January 2, 2027
 
 ---
 
@@ -16,7 +16,7 @@ ParkVision is free to download and sells add-ons through Google Play. Google Pla
 
 ParkVision has leaderboards through **Google Play Games**. If you are signed in to Play Games, the app sends your scores to Google, and other players see them with your Play Games profile name and picture (section 2.4).
 
-On phones and tablets the puzzle is drawn on the screen and the app never asks you for a permission. On an Android XR headset, to put the puzzle on your floor, the app can use your headset's scan of the room and the position of your head. Both are optional, both are used on your device only, and the game plays without them.
+ParkVision never asks you for a permission. On a phone or tablet the puzzle is drawn on the screen. On an Android XR headset it stands on the floor in front of you, and the app uses neither a scan of your room nor the position of your head.
 
 Any user can ask us to delete their data at any time. Section 7 explains how.
 
@@ -54,14 +54,13 @@ The app talks to Google Play through the Google Play Billing library, which is G
 
 On a phone or tablet, Android tells the app where you touch the screen: to slide a vehicle when you drag it, to zoom and turn the view with two fingers, and to press buttons. This is used on the spot and is never saved or sent. The app does not use your camera, your room or the position of your head there, and never asks for them.
 
-### 2.3 Android XR headsets: your room, your head and your hands
+### 2.3 Android XR headsets: your room and your hands
 
 - **Passthrough.** The app shows the parking lot on the floor of your room over the headset's view of the room. Android XR draws that view itself: the app never receives, saves or sends camera images.
-- **Room scan (optional).** If you allow it, the app asks Android XR for the flat surfaces it has found in your room and uses the height of the floor to stand the parking lot on it. Only that height is used, on the spot. It is never saved or sent. If you refuse, the app estimates the floor, and you can drag the lot with the small bar on the floor under the controls, or play in the app's window.
-- **Head position (optional).** If you allow it, the app reads where your head is while you play, to put the parking lot in front of you and to turn the controls and cards to face you. It is used on the spot and is never saved or sent. If you refuse, the lot opens in front of where you stood when the app opened.
+- **Where the parking lot stands.** The app does not scan your room and does not follow your head. It works out a spot on the floor in front of you from where Android XR opened the app, on your device and on the spot; that is never saved or sent. You can drag the lot with the small bar on the floor under the controls, or play in the app's window.
 - **Hands and pointing.** When you pinch a button, a vehicle or the bar that moves the lot, Android XR tells the app what you selected and, while you drag a vehicle or the lot, the direction you point in. This is used on the spot and is never saved or sent. The app does not read the shape of your hands or track your eyes.
 
-Before your headset asks for the room scan and the head position, the app explains what they are for. You can change your answer at any time in the headset's settings.
+Versions before 26.0.10 could ask for your headset's scan of the room and the position of your head. Both were optional, used on your device only and never saved or sent. Version 26.0.10 no longer asks for them; update the app, or take the permission back in the headset's settings.
 
 ### 2.4 Leaderboards (Google Play Games)
 
@@ -98,7 +97,7 @@ To keep your game going, the app saves the following in its private storage on y
 - Your settings for music, sounds and, on phones, vibration
 - Your solution credits, the levels whose solution you unlocked, and the references of the credit packs already added, so that a pack is never added twice
 - The add-ons your Google account owns: a copy of Google Play's answer, so the game also works offline
-- Whether the app has already explained the room scan and head position to you (headsets), or you have already made your first move, so that the playing hint is not shown again (phones and tablets)
+- Whether you have already made your first move, so that the playing hint is not shown again (phones and tablets)
 - For the review prompt: the number of levels you have won in a row and the level you are playing, on how many days you have played and the last of them, and which version last asked for a review and when
 
 **Review prompt.** After several levels won in a row, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.
@@ -136,7 +135,7 @@ The app contains no analytics or crash-reporting code of ours. If the app crashe
 | Data | How long it is kept |
 |---|---|
 | Your purchases | On your Google account, kept by Google under Google's Privacy Policy. |
-| Your touches; room scan, head position and what you pinch on a headset | Not kept: used on the spot while you play. |
+| Your touches; on a headset, what you pinch and where the lot stands | Not kept: used on the spot while you play. |
 | Data on your device (section 3) | Until you reset your progress (progress only), clear the app's storage or uninstall the app. |
 | Your leaderboard scores (Play Games) | Kept by Google with your Play Games profile until you delete your Play Games data (section 7). |
 | Your age range | Not kept: in the app's memory until it closes (section 2.6). |
@@ -188,7 +187,6 @@ You can also complain to a data protection authority. In France, that is the CNI
 
 - We use your purchases to deliver and restore what you bought. This is necessary to perform our contract with you.
 - Your scores go to Google Play Games only if you are signed in to Play Games, to run the leaderboards you see. This is our legitimate interest in providing the game you use.
-- The room scan and the head position are used only if you allow them in your headset. This is your consent, and you can withdraw it in the headset's settings.
 - We use your emails because you asked us something. This is our legitimate interest.
 
 ---
@@ -201,13 +199,11 @@ The game itself plays offline and opens no network connection of its own. The ap
 
 ## 10. System Permissions
 
-- **Room scan (`SCENE_UNDERSTANDING_COARSE`), optional, Android XR headsets only:** the height of your floor (section 2.3).
-- **Head position (`HEAD_TRACKING`), optional, Android XR headsets only:** where your head is, to put the parking lot in front of you and turn its cards to face you (section 2.3).
 - **Google Play purchases (`com.android.vending.BILLING`) and Internet (`INTERNET`):** used only by the Google Play Billing and Google Play Games Services libraries, to reach Google Play for purchases and the leaderboards.
 - **Vibration (`VIBRATE`):** lets the game vibrate on phones, for example when a car drops into its bay. You can switch it off in Settings.
 - **Network state and wake lock (`ACCESS_NETWORK_STATE`, `WAKE_LOCK`):** declared by Android libraries the app is built with. The game does not use them.
 
-ParkVision does not request access to the camera, microphone, location, contacts, eye tracking, hand tracking, files outside its own storage, or any advertising identifier.
+ParkVision does not request access to the camera, a scan of your room, the position of your head, the microphone, location, contacts, eye tracking, hand tracking, files outside its own storage, or any advertising identifier.
 
 ---
 

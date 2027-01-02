@@ -25,16 +25,16 @@ On a phone or tablet, drag it along its lane with your finger. On a headset, loo
 The menu's big button opens your next level. To choose another, pick a world, then a level. During a level, the level gauge opens the list of its world; the house, or the Back gesture, takes you back to the menu. On a headset the menu is a window in your space, and the lot appears on the floor in front of you.
 
 **What do the buttons in a level do?**
-The house leads back to the menu. The gauges show the world, the level (open the list of levels) and your moves against par. The arrows open the previous and the next level, and the line of text shows the task. Restart puts every vehicle back, undo takes back your last move, the lightbulb plays the solution step by step (select it again to stop), the basket sells solution credits, and the gear opens Settings. On a headset all of them stand on one bar in front of the lot; walk around the lot and the bar comes to your side.
+The house leads back to the menu. The gauges show the world, the level (open the list of levels) and your moves against par. The arrows open the previous and the next level, and the line of text shows the task. Restart puts every vehicle back, undo takes back your last move, the lightbulb plays the solution step by step (select it again to stop), the basket sells solution credits, and the gear opens Settings. On a headset all of them stand on one bar in front of the lot.
 
 **Can I change the view on a phone or tablet?**
 Pinch with two fingers to zoom, and twist two fingers to turn the parking lot.
 
 **The lot is in the wrong place (headset).**
-Pinch the small white bar on the floor under the controls and drag it: the lot follows your hand across the floor and turns to face you.
+Pinch the small white bar on the floor under the controls and drag it: the lot follows your hand across the floor.
 
-**Why does ParkVision ask to scan my room and track my head (headset)?**
-On phones and tablets it never does. On a headset, both are optional. With the room scan, the game uses the height of your floor to stand the lot on it. With the head position, it puts the lot in front of you and turns the controls to face you. Nothing leaves your device. If you refuse, the lot opens in front of where you stood when the app opened, on the game's estimate of the floor, and the bar moves it. You can change your answer in the headset's settings.
+**Does ParkVision scan my room or track my head (headset)?**
+No. It asks for no permission, on any device. On a headset the lot opens on the floor in front of where you were when you opened the app, and the small bar under the controls moves it. Versions before 26.0.10 could ask for the room scan and the position of your head; you can take both back in the headset's settings.
 
 **Can I use a keyboard?**
 With a keyboard connected: Z or Backspace undoes the last move, R restarts the level, Escape returns to the menu. Vehicles are moved by dragging.
@@ -86,7 +86,7 @@ Open **Settings → Reset All Progress**. This permanently deletes all level com
 ### Troubleshooting
 
 **The lot floats above the floor or sinks into it (headset).**
-Without the room scan the game estimates where your floor is. Allow the room scan in the headset's settings (Apps → ParkVision → Permissions) and open the level again.
+The game works out where your floor is from where you were when you opened it. Close the app, go to where you want to play, look straight ahead and open it again. If the height is still wrong, the window button on the bar brings the level into the app's window; please tell us which headset you use.
 
 **There is no sound.**
 Check the switches in **Settings** and the device's volume.
